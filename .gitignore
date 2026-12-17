@@ -1,0 +1,8 @@
+# lsm-queue (breeze-db-pass) local ignores
+build/
+.env.local
+Thumbs.db
+.env.*.local
+.direnv/
+*.log
+.DS_Store
